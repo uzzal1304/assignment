@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    box-sizing: border-box;
+}
+body{max-width: 1512px;
+    width: 100%;
+    margin: 0% auto;
+    padding: 0%;
+    font-family: "Inter", sans-serif;
+}
+.navbar{padding-top: 40px;
+    justify-content: space-evenly;
+    display: flex;
+    width:100%;
+    height: 85px;
+    border: 1px solid blue;
+    & h2{position: relative;
+    left: 200px;bottom: 10px;
+    opacity: .2;}
+    .imag{
+            width: 200px; 
+            gap: 4.8px;
+            bottom: 20px;
+            & img {
+                width:100%;
+                height:auto;
+            }
+    }
+    .midd{position: relative;
+         bottom: 12px;
+        & a {text-decoration: none;
+            margin-right: 20px;
+            color: black;
+            
+        }
+            
+        }
+        .end{bottom: 7px;
+            display: flex;
+            position: relative;
+            text-align: center;
+            gap: 25px;
+            .login {
+                padding:0% 20px;
+                border: none;
+                border-radius: 15px;
+            }
+            .getstarted {
+                padding: 0% 20px;
+                background-color: black;
+                color: aliceblue;
+                border: none;
+                border-radius: 15px;
+            }
+        }
+    }
+/*Hero section*/
+.hero{position: relative;
+    display: grid;
+    width: 100%;
+    height: 760px;
+    .kkkk{z-index: -1;
+        position: relative;
+        width: 100%;
+    }
+    .box{width: 70%;
+        height: 344px;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        margin: auto;
+        border-radius: 10px;
+        background-color:#ffffff;
+        position:absolute;
+        align-items: center;
+        .first{z-index: 1;
+               text-align: center;
+               top: 10%;
+               margin: auto;
+               position: relative;
+        }
+        .secend{height: 50px;
+            position: relative;
+            display: flex;
+            justify-content: space-around;
+            top: 20%;
+            & div{border: 1px solid white;
+            display: flex;
+            border-radius: 15px;
+            background-color: #ddd;
+            align-items: center;
+            width: 22%;
+            height: 60px;
+            gap:2rem;
+            padding-left: 20px;
+          & img{right: 10px;position: relative;}    
+}
+        }
+        .third{
+            display: flex;
+            top: 30%;
+            justify-content: space-around;
+            align-items: center;
+            position: relative;
+            left: 10px;
+            & h5{
+                width: 60%;
+                height: 60px;
+                align-items: center;
+                justify-content: center;
+                display: flex;
+                font-size: large;
+                border-radius: 25px;
+                background-color:#ddd ;
+            }
+            & button{
+                width: 250px;
+                height: 60px;
+                text-align: center;
+                border: none;
+                font-size: large;
+                border-radius: 25px;
+                background-color: #00ebc7;
+
+            }
+        }
+    }
+    .zaffr{
+        position:relative;
+        border: 1px solid white;
+        bottom: 120px;
+        width: 250px;
+        border-radius: 10px;
+        font-size: 50px;
+        left: 45%;
+        width: 111;
+        & a{color: #ffffff;}
+    }
+    
+}
+/*BUY/SELL*/
+.buy{& img{width: 100%;}
+    width: 100%;
+    height: 370px;
+    background-color: #fde24f;
+    text-align: center;
+    display: grid;
+    font-size: larger;
+    & h2{top: 30%;position: relative;}
+}
+.features{border: 1px solid #ddd;
+          padding-bottom: 100px;
+          justify-content: space-around;
+          gap: 50px;
+    .secured{display: flex;
+             justify-content: space-around;
+             
+        & div{padding-top: 60px;
+        align-content: center;
+        padding-bottom: 100px;
+           
+            & h4{text-decoration: underline;}
+    }
+        }
+    & h5{
+        font-size: 35px;
+        display: inline;
+        padding: 20px;
+        border:1px solid #ddd;
+        border-radius: 20px;
+        position: relative;
+        top: 10%;left: 41%;
+    }
+}
+/*buysell*/
+.buysell{
+    width: 100%;
+    height: 700px;
+    display: flex;
+    border: 1px solid;
+    
+
+    .sell{place-items: center;
+        width: 100%;
+        justify-content: center;
+        justify-items: start;
+        grid-template-columns: repeat(0, 1fr);
+        display: grid;
+        & h2{align-self: flex-start;
+        font-size: 36px;}
+        
+        & div{display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;       
+            border: 1px solid #ddd;
+            border-radius: 15px;
+            background-color: #ffffff;
+            & p{padding-right:55px ;
+            font-weight: bold;}
+            & img{padding-right: 30px;}
+        }
+        & h3{display: flex;
+            align-items: center;
+            justify-content: center;
+            left: 150px;
+            position: relative;
+             background-color:#000000;
+             text-align: center;
+             width: 200px;
+             border-radius: 10px;
+             color: #ffffff;
+             height: 35px;
+             
+                                
+        }
+    }
+}
+/*sign up*/
+.signup{text-align: center;
+    width: 100%;
+    height: 600px;
+    background-color: #cfbaff;
+    & h2{font-size: 70px;
+    padding-top: 150px;
+    padding-bottom: 100px;
+}
+   & h3{
+    display: inline-block;
+    font-size: 30px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    background-color: #000000;
+    color: #ffffff;
+   }  
+}
+/*spacio*/
+.spacio{border: 1px solid #ddd;
+    margin: 0%;
+    height: 605px;
+    background-color: #000000;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-around;
+    align-items: center;
+     .hhh{color: #ffffff;
+        background-color: #000000;
+        align-self: baseline;
+        margin-top: 150px;
+        margin-left: 100px;
+        display: flex;
+        }
+    & div{
+       
+        & h3{color: #ffffff;
+        font-size: 35px;}
+        & p{color: #ffffff;
+        font-size: larger;
+        line-height: 35px;}
+    }
+}
+/*footer*/
+.footer{margin: 0%;
+    width: 100%;
+    height: 305px;
+    background-color: #000000;
+    & p{color: #ffffff;
+    position: relative;
+    text-align: center;
+top: 80px;
+line-height: 200%;
+font-weight: 500;
+font-size: 13px;}
+}
+/*media*/
+@media screen and (max-width: 767px) {
+.navbar{padding-top:0%;
+    justify-content: space-evenly;
+    display: grid;
+    height: auto;
+    & h2{position: relative;
+    left: 50px;bottom: 10px;
+    opacity: .2;}
+    
+    .midd{position: relative;
+         bottom: 12px;
+         left: -20%;
+        }
+        .end{bottom: 17px;
+            left: -10%;
+        }
+    }
+/*Hero section*/
+.hero{
+    display: grid;
+    .kkkk{width: 100%;
+        height: 700px;
+    }
+    .box{width: 80%;
+        height: auto;
+        .secend{
+            display: grid;
+            gap: 3rem;
+            top: 15%;
+            & div{border: 1px solid white;  
+                width: 100%;  
+}
+        }
+        .third{
+            top: 60%;
+            left:0%;
+    }
+}
+    .zaffr{text-align: center;
+        left: 25%;
+        top: -35%;
+        background-color: #000000;
+        font-size: 20px;
+    }
+    
+}
+/*BUY/SELL*/
+.buy{
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    & img{width: 100%;}
+}
+.features{& h2{
+    text-align: center;
+}
+    .secured{display: grid;
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        justify-items: center;
+        align-items: center;
+}
+& h5{position: relative;
+    left: 15%;
+}
+}
+/*buysell*/
+.buysell{height: auto;
+    display: grid;
+    grid-template-columns: repeat(1, minmax{0, 1fr});
+}
+/*sign up*/
+.signup{
+    height: auto;
+}
+/*spacio*/
+.spacio{justify-items: center;
+    height:auto;
+    grid-template-columns: repeat(1, 1fr);
+    
+}
+}
